@@ -25,6 +25,7 @@ import { getDashboardPath, toRole } from "@/lib/roles";
 import {
   isValidBdPhone,
   isValidEmail,
+  normalizePhone,
   passwordRuleError,
 } from "@/lib/validation";
 import type { TranslationKey } from "@/i18n/dictionaries";
@@ -95,7 +96,7 @@ export function RegisterForm(): React.JSX.Element {
       email: email.trim(),
       password,
       role: accountType, // the server accepts only "user" or "operator" and saves "user" otherwise
-      phone: phone.trim(),
+      phone: normalizePhone(phone),
       district,
       ...(accountType === "operator" ? { farmName: farmName.trim() } : {}),
     });
