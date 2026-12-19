@@ -1,14 +1,34 @@
-"use client";
+import { HeroSection } from "@/components/home/hero-section";
+import { HowItWorksSection } from "@/components/home/how-it-works-section";
+import { LatestBatchesSection } from "@/components/home/latest-batches-section";
+import { WhyFarmersSection } from "@/components/home/why-farmers-section";
+import { apiFetch } from "@/lib/api";
+import type { Batch, BatchListResponse } from "@/types/batch";
 
-import { useLanguage } from "@/components/providers/language-provider";
+// always fresh: the section must show the latest open batches
+export const dynamic = "force-dynamic";
 
-export default function HomePage(): React.JSX.Element {
-  const { t } = useLanguage();
+async function loadLatestBatches(): Promise<Batch[] | null> {
+  try {
+    const data: BatchListResponse = await apiFetch<BatchListResponse>(
+      "/api/batches?limit=6&inStock=true",
+      { cache: "no-store" },
+    );
+    return data.batches;
+  } catch {
+    return null;
+  }
+}
+
+export default async function HomePage(): Promise<React.JSX.Element> {
+  const batches: Batch[] | null = await loadLatestBatches();
 
   return (
-    <main className="mx-auto flex min-h-[60vh] max-w-3xl flex-col items-center justify-center gap-3 px-4 text-center">
-      <h1 className="text-4xl font-bold text-primary">{t("brand.name")}</h1>
-      <p className="text-muted-foreground">{t("brand.tagline")}</p>
+    <main>
+      <HeroSection />
+      <LatestBatchesSection batches={batches} />
+      <HowItWorksSection />
+      <WhyFarmersSection />
     </main>
   );
 }
