@@ -1,0 +1,20 @@
+import type { Language } from "@/i18n/dictionaries";
+
+const LOCALES: Record<Language, string> = { en: "en-US", bn: "bn-BD" };
+
+export function formatNumber(value: number, language: Language): string {
+  return new Intl.NumberFormat(LOCALES[language]).format(value);
+}
+
+export function formatBdt(value: number, language: Language): string {
+  return `৳${formatNumber(value, language)}`;
+}
+
+export function formatDate(iso: string, language: Language): string {
+  return new Intl.DateTimeFormat(LOCALES[language], {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    timeZone: "Asia/Dhaka",
+  }).format(new Date(iso));
+}
