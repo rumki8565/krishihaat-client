@@ -18,3 +18,13 @@ export function formatDate(iso: string, language: Language): string {
     timeZone: "Asia/Dhaka",
   }).format(new Date(iso));
 }
+
+export function fillTemplate(
+  template: string,
+  values: Record<string, string>,
+): string {
+  return template.replace(
+    /\{(\w+)\}/g,
+    (match: string, key: string): string => values[key] ?? match,
+  );
+}

@@ -162,6 +162,29 @@ const en = {
   "cta.title": "Are you a farmer or an agro-entrepreneur?",
   "cta.text":
     "Register as an operator, get verified, and sell your upcoming harvest directly to city buyers.",
+  "batches.title": "Harvest Batches",
+  "batches.subtitle":
+    "Browse upcoming harvests from verified farmer groups and pre-order the kilograms you need.",
+  "batches.search.label": "Search batches",
+  "batches.search.placeholder": "Search by batch title or crop name",
+  "batches.search.clear": "Clear search",
+  "batches.filter.category": "Crop category",
+  "batches.filter.district": "District",
+  "batches.filter.sort": "Sort by",
+  "batches.filter.allCategories": "All categories",
+  "batches.filter.allDistricts": "All districts",
+  "batches.sort.latest": "Newest first",
+  "batches.sort.priceAsc": "Price: Low to High",
+  "batches.sort.priceDesc": "Price: High to Low",
+  "batches.sort.harvest": "Harvest Date: Soonest",
+  "batches.clear": "Clear filters",
+  "batches.results": "Showing {from}-{to} of {total} batches",
+  "batches.empty": "No batches match your search",
+  "batches.emptyHint": "Try a different keyword or clear some of the filters.",
+  "pagination.label": "Pagination",
+  "pagination.previous": "Previous",
+  "pagination.next": "Next",
+  "pagination.page": "Page {page}",
 };
 
 export type TranslationKey = keyof typeof en;
@@ -319,6 +342,29 @@ const bn: Record<TranslationKey, string> = {
   "cta.title": "আপনি কি কৃষক বা কৃষি-উদ্যোক্তা?",
   "cta.text":
     "অপারেটর হিসেবে রেজিস্টার করুন, যাচাই হয়ে নিন এবং আপনার আসন্ন ফসল সরাসরি শহরের ক্রেতাদের কাছে বিক্রি করুন।",
+  "batches.title": "হার্ভেস্ট ব্যাচ",
+  "batches.subtitle":
+    "যাচাইকৃত কৃষক গ্রুপের আসন্ন ফসল দেখুন এবং প্রয়োজনীয় কেজি প্রি-অর্ডার করুন।",
+  "batches.search.label": "ব্যাচ খুঁজুন",
+  "batches.search.placeholder": "ব্যাচের নাম বা ফসলের নাম দিয়ে খুঁজুন",
+  "batches.search.clear": "সার্চ মুছুন",
+  "batches.filter.category": "ফসলের ধরন",
+  "batches.filter.district": "জেলা",
+  "batches.filter.sort": "সাজান",
+  "batches.filter.allCategories": "সব ধরন",
+  "batches.filter.allDistricts": "সব জেলা",
+  "batches.sort.latest": "নতুন আগে",
+  "batches.sort.priceAsc": "দাম: কম থেকে বেশি",
+  "batches.sort.priceDesc": "দাম: বেশি থেকে কম",
+  "batches.sort.harvest": "ফসল তোলার তারিখ: সবচেয়ে আগে",
+  "batches.clear": "ফিল্টার মুছুন",
+  "batches.results": "মোট {total}টি ব্যাচের মধ্যে {from}-{to} দেখানো হচ্ছে",
+  "batches.empty": "আপনার সার্চের সাথে মিলে এমন কোনো ব্যাচ নেই",
+  "batches.emptyHint": "অন্য শব্দ দিয়ে খুঁজুন অথবা কিছু ফিল্টার মুছে দিন।",
+  "pagination.label": "পেজ নেভিগেশন",
+  "pagination.previous": "আগের",
+  "pagination.next": "পরের",
+  "pagination.page": "পেজ {page}",
 };
 
 export const dictionaries: Record<Language, Record<TranslationKey, string>> = {
