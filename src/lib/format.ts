@@ -28,3 +28,14 @@ export function fillTemplate(
     (match: string, key: string): string => values[key] ?? match,
   );
 }
+
+export function formatDateTime(iso: string, language: Language): string {
+  return new Intl.DateTimeFormat(LOCALES[language], {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    hour: "numeric",
+    minute: "2-digit",
+    timeZone: "Asia/Dhaka",
+  }).format(new Date(iso));
+}
