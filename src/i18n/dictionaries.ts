@@ -244,6 +244,47 @@ const en = {
   "order.err.qtyMax": "Only {max} kg is available",
   "order.toast.failed": "Could not place the order",
   "order.toast.loginAgain": "Please log in again to continue",
+  "status.order.pending": "Pending",
+  "status.order.confirmed": "Confirmed",
+  "status.order.dispatched": "Dispatched",
+  "status.order.delivered": "Delivered",
+  "status.order.failed": "Failed",
+  "status.order.cancelled": "Cancelled",
+  "status.payment.unpaid": "Unpaid",
+  "status.payment.paid": "Paid",
+  "status.payment.refund_pending": "Refund Pending",
+  "status.record.valid": "Valid",
+  "status.record.failed": "Failed",
+  "status.record.cancelled": "Cancelled",
+
+  "pay.checking": "Verifying your payment...",
+  "pay.checkingHint": "Please do not close or refresh this page.",
+  "pay.success.title": "Payment successful",
+  "pay.success.text":
+    "Your pre-order is confirmed. The farmer will dispatch it after the harvest.",
+  "pay.soldOut.title": "Sold out: refund pending",
+  "pay.soldOut.text":
+    "Your payment was received, but the last kilograms of this batch were taken by another buyer at the same moment, so your order could not be confirmed. It is marked as refund pending.",
+  "pay.pending.title": "Payment is still being processed",
+  "pay.pending.text":
+    "We have not received the final confirmation from the payment provider yet. This can take a moment.",
+  "pay.retry": "Check again",
+  "pay.error.title": "We could not check your payment",
+  "pay.error.text":
+    "Please try again. If money was taken from your account, check My Orders in a few minutes.",
+  "pay.fail.title": "Payment failed",
+  "pay.fail.text":
+    "Your payment could not be completed. Nothing was charged to you.",
+  "pay.cancel.title": "Payment cancelled",
+  "pay.cancel.text": "You cancelled the payment. Nothing was charged to you.",
+  "pay.field.batch": "Batch",
+  "pay.field.quantity": "Quantity",
+  "pay.field.tranId": "Transaction ID",
+  "pay.field.orderStatus": "Order status",
+  "pay.field.paymentStatus": "Payment status",
+  "pay.viewOrders": "View My Orders",
+  "pay.browse": "Browse more harvests",
+  "pay.backToBatch": "Back to the batch",
 };
 
 export type TranslationKey = keyof typeof en;
@@ -479,6 +520,48 @@ const bn: Record<TranslationKey, string> = {
   "order.err.qtyMax": "মাত্র {max} কেজি উপলব্ধ",
   "order.toast.failed": "অর্ডার করা যায়নি",
   "order.toast.loginAgain": "চালিয়ে যেতে আবার লগইন করুন",
+  "status.order.pending": "অপেক্ষমাণ",
+  "status.order.confirmed": "নিশ্চিত",
+  "status.order.dispatched": "পাঠানো হয়েছে",
+  "status.order.delivered": "ডেলিভারি সম্পন্ন",
+  "status.order.failed": "ব্যর্থ",
+  "status.order.cancelled": "বাতিল",
+  "status.payment.unpaid": "অপরিশোধিত",
+  "status.payment.paid": "পরিশোধিত",
+  "status.payment.refund_pending": "রিফান্ড অপেক্ষমাণ",
+  "status.record.valid": "বৈধ",
+  "status.record.failed": "ব্যর্থ",
+  "status.record.cancelled": "বাতিল",
+
+  "pay.checking": "আপনার পেমেন্ট যাচাই করা হচ্ছে...",
+  "pay.checkingHint": "অনুগ্রহ করে এই পেজ বন্ধ বা রিফ্রেশ করবেন না।",
+  "pay.success.title": "পেমেন্ট সফল হয়েছে",
+  "pay.success.text":
+    "আপনার প্রি-অর্ডার নিশ্চিত হয়েছে। ফসল তোলার পর কৃষক তা পাঠিয়ে দেবেন।",
+  "pay.soldOut.title": "বিক্রি শেষ: রিফান্ড অপেক্ষমাণ",
+  "pay.soldOut.text":
+    "আপনার পেমেন্ট পাওয়া গেছে, কিন্তু একই মুহূর্তে অন্য একজন ক্রেতা এই ব্যাচের শেষ কেজিগুলো নিয়ে নিয়েছেন, তাই আপনার অর্ডার নিশ্চিত করা যায়নি। এটি রিফান্ড অপেক্ষমাণ হিসেবে চিহ্নিত করা হয়েছে।",
+  "pay.pending.title": "পেমেন্ট এখনও প্রক্রিয়াধীন",
+  "pay.pending.text":
+    "পেমেন্ট প্রদানকারীর কাছ থেকে চূড়ান্ত নিশ্চিতকরণ এখনও পাওয়া যায়নি। এতে কিছুটা সময় লাগতে পারে।",
+  "pay.retry": "আবার দেখুন",
+  "pay.error.title": "আপনার পেমেন্ট যাচাই করা যায়নি",
+  "pay.error.text":
+    "অনুগ্রহ করে আবার চেষ্টা করুন। যদি আপনার অ্যাকাউন্ট থেকে টাকা কাটা হয়ে থাকে, কয়েক মিনিট পর আমার অর্ডার দেখুন।",
+  "pay.fail.title": "পেমেন্ট ব্যর্থ হয়েছে",
+  "pay.fail.text":
+    "আপনার পেমেন্ট সম্পন্ন করা যায়নি। আপনার কাছ থেকে কোনো টাকা কাটা হয়নি।",
+  "pay.cancel.title": "পেমেন্ট বাতিল হয়েছে",
+  "pay.cancel.text":
+    "আপনি পেমেন্ট বাতিল করেছেন। আপনার কাছ থেকে কোনো টাকা কাটা হয়নি।",
+  "pay.field.batch": "ব্যাচ",
+  "pay.field.quantity": "পরিমাণ",
+  "pay.field.tranId": "ট্রানজেকশন আইডি",
+  "pay.field.orderStatus": "অর্ডারের অবস্থা",
+  "pay.field.paymentStatus": "পেমেন্টের অবস্থা",
+  "pay.viewOrders": "আমার অর্ডার দেখুন",
+  "pay.browse": "আরও ফসল দেখুন",
+  "pay.backToBatch": "ব্যাচে ফিরে যান",
 };
 
 export const dictionaries: Record<Language, Record<TranslationKey, string>> = {
