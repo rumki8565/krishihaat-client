@@ -101,17 +101,11 @@ export function BatchCard({
                 {t("batch.perKg")}
               </p>
             </div>
-            {soldOut ? (
-              <Button size="sm" disabled>
-                {t("batch.soldOut")}
-              </Button>
-            ) : (
-              <Button size="sm" asChild>
-                <Link href={`/batches/${batch._id}`}>
-                  {t("batch.viewDetails")}
-                </Link>
-              </Button>
-            )}
+            <Button size="sm" variant={soldOut ? "outline" : "default"} asChild>
+              <Link href={`/batches/${batch._id}`}>
+                {t("batch.viewDetails")}
+              </Link>
+            </Button>
           </div>
         </div>
       </div>
