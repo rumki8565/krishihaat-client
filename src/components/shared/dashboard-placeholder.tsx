@@ -1,11 +1,9 @@
 "use client";
 
-import { useRouter } from "next/navigation";
-import { toast } from "sonner";
-import { Button } from "@/components/ui/button";
-import { AuthGuard } from "@/components/shared/auth-guard";
-import { signOut, useSession } from "@/lib/auth-client";
-import { clearCachedToken } from "@/lib/token";
+import { PageHeader } from "@/components/dashboard/page-header";
+import { useLanguage } from "@/components/providers/language-provider";
+import { useSession } from "@/lib/auth-client";
+import { fillTemplate } from "@/lib/format";
 import { toRole, type UserRole } from "@/lib/roles";
 
 interface DashboardPlaceholderProps {
@@ -17,25 +15,19 @@ export function DashboardPlaceholder({
   title,
   role,
 }: DashboardPlaceholderProps): React.JSX.Element {
-  const router = useRouter();
+  const { t } = useLanguage();
   const { data: session } = useSession();
 
-  async function handleLogout(): Promise<void> {
-    await signOut();
-    clearCachedToken();
-    toast.success("Logged out");
-    router.push("/login");
-    router.refresh();
-  }
-
   return (
-    <AuthGuard allowedRoles={[role]}>
-      <main className="mx-auto max-w-xl space-y-4 p-8">
-        <h1 className="text-3xl font-bold text-primary">{title}</h1>
-        <p>
-          Logged in as <strong>{session?.user.name}</strong> (
-          {session?.user.email})
-        </p>
+    <div>
+      <PageHeader
+        title={title}
+        description={fillTemplate(t("dash.welcome"), {
+          name: session?.user.name ?? "",
+        })}
+      />
+      <div className="space-y-2 rounded-xl border bg-card p-6 text-sm shadow-sm">
+        <p>Email: {session?.user.email}</p>
         <p>Role: {toRole(session?.user.role)}</p>
         {role === "operator" ? (
           <p>
@@ -43,10 +35,7 @@ export function DashboardPlaceholder({
             {session?.user.isVerified ? "yes" : "no (waiting for admin)"}
           </p>
         ) : null}
-        <Button variant="outline" onClick={handleLogout}>
-          Logout
-        </Button>
-      </main>
-    </AuthGuard>
+      </div>
+    </div>
   );
 }

@@ -26,7 +26,7 @@ interface UserMenuProps {
   role: UserRole;
 }
 
-function getInitials(name: string): string {
+export function getInitials(name: string): string {
   const letters: string = name
     .split(" ")
     .filter((part: string): boolean => part.length > 0)
