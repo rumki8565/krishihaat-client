@@ -591,6 +591,66 @@ const en = {
   "assistant.onlyBuyers.title": "The assistant is for buyers",
   "assistant.onlyBuyers.text":
     "Log in with a buyer account to chat. Operators can use the AI description writer on the Add Batch page.",
+  "about.title": "About KrishiHaat",
+  "about.subtitle":
+    "A farm-to-home platform where verified farmer groups sell their upcoming harvest straight to city buyers, before it is picked.",
+  "about.problem.eyebrow": "Why we built it",
+  "about.problem.title": "Too many hands between the farm and your plate",
+  "about.problem.text":
+    "In Bangladesh, mangoes, lychees, aromatic rice, honey and river fish usually pass through 3 to 4 middlemen before they reach a city buyer. Farmers get a low price, and buyers pay more for produce they cannot trace.",
+  "about.problem.solution":
+    "KrishiHaat uses pre-orders: the farmer knows the demand and is paid before the harvest, and the buyer gets fresh produce at a fair price straight from the source.",
+  "about.fact1.value": "3-4",
+  "about.fact1.label": "middlemen in a usual supply chain",
+  "about.fact2.value": "0",
+  "about.fact2.label": "middlemen on KrishiHaat",
+  "about.fact3.value": "100%",
+  "about.fact3.label": "of batches show their farm and district",
+  "about.roles.eyebrow": "Who uses KrishiHaat",
+  "about.roles.title": "Three roles, one platform",
+  "about.roles.buyer.title": "Buyers",
+  "about.roles.buyer.text":
+    "Browse open batches, pre-order the kilograms you need, pay securely, track your orders and ask the AI assistant for recommendations.",
+  "about.roles.operator.title": "Operators (farmer groups)",
+  "about.roles.operator.text":
+    "Register, get verified, post harvest batches, see who ordered, and move each batch from open to dispatched to delivered.",
+  "about.roles.admin.title": "Admin",
+  "about.roles.admin.text":
+    "Manages the crop list, verifies operators and watches the platform's orders, payments and analytics.",
+  "about.farmers.eyebrow": "For farmers",
+  "about.farmers.title": "How to sell your harvest",
+  "about.farmers.step1":
+    "Register as an operator with your farm or group name.",
+  "about.farmers.step2": "Wait for the admin to verify your account.",
+  "about.farmers.step3":
+    "Post a harvest batch: the crop, district, harvest date, kilograms and price.",
+  "about.farmers.step4":
+    "Follow the orders, then mark the batch as dispatched and later as delivered.",
+  "about.farmers.note":
+    "If a harvest fails because of a flood or a storm, you can cancel the batch and every paid order is marked Refund Pending.",
+  "about.faq.eyebrow": "Questions",
+  "about.faq.title": "Frequently asked questions",
+  "about.faq.q1": "When do I pay?",
+  "about.faq.a1":
+    "You pay online when you place the pre-order. The order is confirmed only after the payment is verified.",
+  "about.faq.q2": "When will I get my produce?",
+  "about.faq.a2":
+    "After the harvest date. The farmer picks, packs and dispatches your order, and you can follow its status in My Orders.",
+  "about.faq.q3": "What if the harvest fails?",
+  "about.faq.a3":
+    "The farmer can cancel the batch. Every paid order of that batch becomes Refund Pending.",
+  "about.faq.q4": "What if the batch sells out while I am paying?",
+  "about.faq.a4":
+    "Stock is never oversold. If the last kilograms were taken a moment earlier, your order is marked Refund Pending and you see a clear message.",
+  "about.faq.q5": "Can I trust the farmers?",
+  "about.faq.a5":
+    "Only operators approved by the admin team can post batches, and every batch shows its farm, operator and district.",
+
+  "notFound.title": "Page not found",
+  "notFound.text":
+    "We could not find the page you are looking for. It may have moved, or the link may be wrong.",
+  "error.title": "Something went wrong",
+  "error.text": "An unexpected error happened. Please try again.",
 };
 
 export type TranslationKey = keyof typeof en;
@@ -1175,6 +1235,67 @@ const bn: Record<TranslationKey, string> = {
   "assistant.onlyBuyers.title": "সহকারী শুধু ক্রেতাদের জন্য",
   "assistant.onlyBuyers.text":
     "চ্যাট করতে ক্রেতার অ্যাকাউন্টে লগইন করুন। অপারেটররা ব্যাচ যোগ করার পেজে এআই বিবরণ লেখক ব্যবহার করতে পারেন।",
+  "about.title": "কৃষিহাট সম্পর্কে",
+  "about.subtitle":
+    "খামার থেকে ঘরে পৌঁছানোর একটি প্ল্যাটফর্ম, যেখানে যাচাইকৃত কৃষক গ্রুপ ফসল তোলার আগেই তাদের আসন্ন ফসল সরাসরি শহরের ক্রেতাদের কাছে বিক্রি করে।",
+  "about.problem.eyebrow": "কেন তৈরি করা হলো",
+  "about.problem.title": "খামার আর আপনার পাতের মাঝে অনেক হাত",
+  "about.problem.text":
+    "বাংলাদেশে আম, লিচু, সুগন্ধি চাল, মধু ও নদীর মাছ শহরের ক্রেতার কাছে পৌঁছানোর আগে সাধারণত ৩ থেকে ৪ জন মধ্যস্বত্বভোগীর হাত ঘোরে। কৃষক কম দাম পান, আর ক্রেতা যে ফসলের উৎস জানেন না তার জন্য বেশি দাম দেন।",
+  "about.problem.solution":
+    "কৃষিহাট প্রি-অর্ডার ব্যবহার করে: কৃষক আগেই চাহিদা জানতে পারেন এবং ফসল তোলার আগেই টাকা পান, আর ক্রেতা উৎস থেকে সরাসরি ন্যায্য দামে তাজা ফসল পান।",
+  "about.fact1.value": "৩-৪",
+  "about.fact1.label": "সাধারণ সরবরাহ শৃঙ্খলে মধ্যস্বত্বভোগী",
+  "about.fact2.value": "০",
+  "about.fact2.label": "কৃষিহাটে মধ্যস্বত্বভোগী",
+  "about.fact3.value": "১০০%",
+  "about.fact3.label": "ব্যাচে খামার ও জেলার নাম দেখানো থাকে",
+  "about.roles.eyebrow": "কারা ব্যবহার করেন",
+  "about.roles.title": "তিনটি ভূমিকা, একটি প্ল্যাটফর্ম",
+  "about.roles.buyer.title": "ক্রেতা",
+  "about.roles.buyer.text":
+    "উন্মুক্ত ব্যাচ দেখুন, প্রয়োজনীয় কেজি প্রি-অর্ডার করুন, নিরাপদে পেমেন্ট করুন, অর্ডার অনুসরণ করুন এবং সুপারিশের জন্য এআই সহকারীকে জিজ্ঞাসা করুন।",
+  "about.roles.operator.title": "অপারেটর (কৃষক গ্রুপ)",
+  "about.roles.operator.text":
+    "রেজিস্টার করুন, যাচাই হয়ে নিন, ফসলের ব্যাচ দিন, কারা অর্ডার করেছেন দেখুন এবং প্রতিটি ব্যাচ উন্মুক্ত থেকে পাঠানো ও ডেলিভারি পর্যন্ত এগিয়ে নিন।",
+  "about.roles.admin.title": "অ্যাডমিন",
+  "about.roles.admin.text":
+    "ফসলের তালিকা পরিচালনা করেন, অপারেটরদের যাচাই করেন এবং প্ল্যাটফর্মের অর্ডার, পেমেন্ট ও বিশ্লেষণ দেখেন।",
+  "about.farmers.eyebrow": "কৃষকদের জন্য",
+  "about.farmers.title": "কীভাবে আপনার ফসল বিক্রি করবেন",
+  "about.farmers.step1":
+    "আপনার খামার বা গ্রুপের নাম দিয়ে অপারেটর হিসেবে রেজিস্টার করুন।",
+  "about.farmers.step2":
+    "অ্যাডমিন আপনার অ্যাকাউন্ট যাচাই করা পর্যন্ত অপেক্ষা করুন।",
+  "about.farmers.step3":
+    "ফসলের ব্যাচ দিন: ফসল, জেলা, ফসল তোলার তারিখ, কেজি ও দাম।",
+  "about.farmers.step4":
+    "অর্ডার অনুসরণ করুন, তারপর ব্যাচকে প্রথমে পাঠানো ও পরে ডেলিভারি সম্পন্ন হিসেবে চিহ্নিত করুন।",
+  "about.farmers.note":
+    "বন্যা বা ঝড়ে ফসল নষ্ট হলে আপনি ব্যাচ বাতিল করতে পারেন, আর সব পরিশোধিত অর্ডার রিফান্ড অপেক্ষমাণ হয়ে যায়।",
+  "about.faq.eyebrow": "প্রশ্ন",
+  "about.faq.title": "সাধারণ জিজ্ঞাসা",
+  "about.faq.q1": "কখন পেমেন্ট করতে হয়?",
+  "about.faq.a1":
+    "প্রি-অর্ডার দেওয়ার সময়ই অনলাইনে পেমেন্ট করতে হয়। পেমেন্ট যাচাই হওয়ার পরই অর্ডার নিশ্চিত হয়।",
+  "about.faq.q2": "আমি কখন ফসল পাব?",
+  "about.faq.a2":
+    "ফসল তোলার তারিখের পর। কৃষক ফসল তুলে, প্যাক করে পাঠিয়ে দেন, আর আপনি আমার অর্ডারে এর অবস্থা দেখতে পারেন।",
+  "about.faq.q3": "ফসল নষ্ট হলে কী হবে?",
+  "about.faq.a3":
+    "কৃষক ব্যাচ বাতিল করতে পারেন। সেই ব্যাচের সব পরিশোধিত অর্ডার রিফান্ড অপেক্ষমাণ হয়ে যায়।",
+  "about.faq.q4": "পেমেন্টের সময় ব্যাচ বিক্রি হয়ে গেলে কী হবে?",
+  "about.faq.a4":
+    "স্টকের বেশি কখনো বিক্রি হয় না। শেষ কেজিগুলো এক মুহূর্ত আগে অন্য কেউ নিয়ে নিলে আপনার অর্ডার রিফান্ড অপেক্ষমাণ হিসেবে চিহ্নিত হয় এবং আপনি স্পষ্ট বার্তা দেখেন।",
+  "about.faq.q5": "কৃষকদের কি বিশ্বাস করা যায়?",
+  "about.faq.a5":
+    "শুধু অ্যাডমিন দল দ্বারা অনুমোদিত অপারেটররাই ব্যাচ দিতে পারেন, আর প্রতিটি ব্যাচে খামার, অপারেটর ও জেলার নাম দেখানো থাকে।",
+
+  "notFound.title": "পেজ পাওয়া যায়নি",
+  "notFound.text":
+    "আপনি যে পেজটি খুঁজছেন তা পাওয়া যায়নি। হয়তো এটি সরে গেছে, অথবা লিংকটি ভুল।",
+  "error.title": "কিছু একটা সমস্যা হয়েছে",
+  "error.text": "একটি অপ্রত্যাশিত সমস্যা হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।",
 };
 
 export const dictionaries: Record<Language, Record<TranslationKey, string>> = {
