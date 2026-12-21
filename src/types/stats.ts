@@ -4,3 +4,10 @@ export interface UserStats {
   totalKgPurchased: number;
   totalSpent: number;
 }
+
+export interface OperatorStats {
+  totalBatches: number;
+  openBatches: number;
+  totalKgSold: number;
+  totalRevenue: number;
+}

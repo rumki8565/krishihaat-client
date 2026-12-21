@@ -22,3 +22,12 @@ export function passwordRuleError(value: string): TranslationKey | null {
   if (!/[a-z]/.test(value)) return "auth.err.passwordLower";
   return null;
 }
+
+export function isHttpUrl(value: string): boolean {
+  try {
+    const url = new URL(value);
+    return url.protocol === "http:" || url.protocol === "https:";
+  } catch {
+    return false;
+  }
+}

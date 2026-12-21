@@ -1,11 +1,12 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { ApiError } from "@/lib/api";
 import { apiFetchAuth } from "@/lib/token";
 
 export type DataState<T> =
   | { status: "loading" }
-  | { status: "error"; message: string }
+  | { status: "error"; message: string; httpStatus: number }
   | { status: "ready"; data: T };
 
 interface AuthedData<T> {
@@ -33,6 +34,7 @@ export function useAuthedData<T>(path: string): AuthedData<T> {
             status: "error",
             message:
               error instanceof Error ? error.message : "Something went wrong",
+            httpStatus: error instanceof ApiError ? error.status : 0,
           });
         }
       });
