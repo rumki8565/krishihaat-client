@@ -564,6 +564,33 @@ const en = {
   "profile.save": "Save changes",
   "profile.toast.saved": "Profile updated",
   "profile.toast.failed": "Could not update your profile",
+  "assistant.title": "Harvest Assistant",
+  "assistant.subtitle":
+    "Ask about crops, seasons, prices and open batches. I only recommend batches that are really available on KrishiHaat.",
+  "assistant.welcome":
+    "Hi! I am your KrishiHaat Harvest Assistant. Tell me what you need, for example the crop, how many kg and your district.",
+  "assistant.placeholder": "Ask about crops, batches or prices...",
+  "assistant.send": "Send",
+  "assistant.thinking": "Thinking...",
+  "assistant.newChat": "New chat",
+  "assistant.try": "Try asking",
+  "assistant.prompt1": "I need 10 kg of good mango in Dhaka this month",
+  "assistant.prompt2": "Which fish batches are open right now?",
+  "assistant.prompt3": "What is the cheapest crop per kg?",
+  "assistant.prompt4": "How does pre-ordering work?",
+  "assistant.error":
+    "The assistant could not answer right now. Please try again.",
+  "assistant.retry": "Try again",
+  "assistant.disclaimer":
+    "The assistant can make mistakes. Please check the batch details before you order.",
+  "assistant.recommended": "Recommended batches",
+  "assistant.chatLabel": "Conversation with the assistant",
+  "assistant.loginTitle": "Log in to chat with the assistant",
+  "assistant.loginText":
+    "The Harvest Assistant is free for buyers. Log in or create a buyer account to start.",
+  "assistant.onlyBuyers.title": "The assistant is for buyers",
+  "assistant.onlyBuyers.text":
+    "Log in with a buyer account to chat. Operators can use the AI description writer on the Add Batch page.",
 };
 
 export type TranslationKey = keyof typeof en;
@@ -1121,6 +1148,33 @@ const bn: Record<TranslationKey, string> = {
   "profile.save": "পরিবর্তন সংরক্ষণ করুন",
   "profile.toast.saved": "প্রোফাইল আপডেট হয়েছে",
   "profile.toast.failed": "প্রোফাইল আপডেট করা যায়নি",
+  "assistant.title": "হার্ভেস্ট সহকারী",
+  "assistant.subtitle":
+    "ফসল, মৌসুম, দাম ও উন্মুক্ত ব্যাচ সম্পর্কে জিজ্ঞাসা করুন। আমি শুধু কৃষিহাটে সত্যিই পাওয়া যাচ্ছে এমন ব্যাচ সুপারিশ করি।",
+  "assistant.welcome":
+    "হাই! আমি আপনার কৃষিহাট হার্ভেস্ট সহকারী। আপনার কী দরকার বলুন, যেমন ফসলের নাম, কত কেজি এবং আপনার জেলা।",
+  "assistant.placeholder": "ফসল, ব্যাচ বা দাম সম্পর্কে জিজ্ঞাসা করুন...",
+  "assistant.send": "পাঠান",
+  "assistant.thinking": "ভাবছি...",
+  "assistant.newChat": "নতুন চ্যাট",
+  "assistant.try": "জিজ্ঞাসা করে দেখুন",
+  "assistant.prompt1": "এই মাসে ঢাকায় ১০ কেজি ভালো আম দরকার",
+  "assistant.prompt2": "এই মুহূর্তে কোন মাছের ব্যাচ উন্মুক্ত আছে?",
+  "assistant.prompt3": "কোন ফসলের প্রতি কেজি দাম সবচেয়ে কম?",
+  "assistant.prompt4": "প্রি-অর্ডার কীভাবে কাজ করে?",
+  "assistant.error":
+    "সহকারী এখন উত্তর দিতে পারছে না। অনুগ্রহ করে আবার চেষ্টা করুন।",
+  "assistant.retry": "আবার চেষ্টা করুন",
+  "assistant.disclaimer":
+    "সহকারী ভুল করতে পারে। অর্ডার করার আগে ব্যাচের বিবরণ দেখে নিন।",
+  "assistant.recommended": "সুপারিশকৃত ব্যাচ",
+  "assistant.chatLabel": "সহকারীর সাথে কথোপকথন",
+  "assistant.loginTitle": "সহকারীর সাথে কথা বলতে লগইন করুন",
+  "assistant.loginText":
+    "হার্ভেস্ট সহকারী ক্রেতাদের জন্য বিনামূল্যে। শুরু করতে লগইন করুন বা ক্রেতার অ্যাকাউন্ট খুলুন।",
+  "assistant.onlyBuyers.title": "সহকারী শুধু ক্রেতাদের জন্য",
+  "assistant.onlyBuyers.text":
+    "চ্যাট করতে ক্রেতার অ্যাকাউন্টে লগইন করুন। অপারেটররা ব্যাচ যোগ করার পেজে এআই বিবরণ লেখক ব্যবহার করতে পারেন।",
 };
 
 export const dictionaries: Record<Language, Record<TranslationKey, string>> = {
