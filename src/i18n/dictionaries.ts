@@ -552,6 +552,18 @@ const en = {
   "tx.totalValid": "Total valid revenue",
   "tx.empty": "No transactions found",
   "tx.emptyHint": "Try another status filter.",
+  "profile.title": "My Profile",
+  "profile.subtitle":
+    "Update your details. Your email and role cannot be changed.",
+  "profile.email": "Email (cannot be changed)",
+  "profile.role": "Role (cannot be changed)",
+  "profile.photo": "Profile photo",
+  "profile.address.user": "Delivery address",
+  "profile.address.operator": "Farm address",
+  "profile.joined": "Member since {date}",
+  "profile.save": "Save changes",
+  "profile.toast.saved": "Profile updated",
+  "profile.toast.failed": "Could not update your profile",
 };
 
 export type TranslationKey = keyof typeof en;
@@ -1098,6 +1110,17 @@ const bn: Record<TranslationKey, string> = {
   "tx.totalValid": "মোট বৈধ আয়",
   "tx.empty": "কোনো লেনদেন পাওয়া যায়নি",
   "tx.emptyHint": "অন্য একটি অবস্থার ফিল্টার চেষ্টা করুন।",
+  "profile.title": "আমার প্রোফাইল",
+  "profile.subtitle": "আপনার তথ্য হালনাগাদ করুন। ইমেইল ও রোল বদলানো যায় না।",
+  "profile.email": "ইমেইল (বদলানো যায় না)",
+  "profile.role": "রোল (বদলানো যায় না)",
+  "profile.photo": "প্রোফাইল ছবি",
+  "profile.address.user": "ডেলিভারির ঠিকানা",
+  "profile.address.operator": "খামারের ঠিকানা",
+  "profile.joined": "সদস্য হয়েছেন {date}",
+  "profile.save": "পরিবর্তন সংরক্ষণ করুন",
+  "profile.toast.saved": "প্রোফাইল আপডেট হয়েছে",
+  "profile.toast.failed": "প্রোফাইল আপডেট করা যায়নি",
 };
 
 export const dictionaries: Record<Language, Record<TranslationKey, string>> = {
