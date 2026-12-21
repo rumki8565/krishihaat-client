@@ -39,3 +39,19 @@ export function formatDateTime(iso: string, language: Language): string {
     timeZone: "Asia/Dhaka",
   }).format(new Date(iso));
 }
+
+export function formatCompact(value: number, language: Language): string {
+  return new Intl.NumberFormat(LOCALES[language], {
+    notation: "compact",
+    maximumFractionDigits: 1,
+  }).format(value);
+}
+
+// "2026-11" becomes "Nov 26" (or the Bangla form)
+export function formatMonth(month: string, language: Language): string {
+  return new Intl.DateTimeFormat(LOCALES[language], {
+    month: "short",
+    year: "2-digit",
+    timeZone: "UTC",
+  }).format(new Date(`${month}-01T00:00:00Z`));
+}

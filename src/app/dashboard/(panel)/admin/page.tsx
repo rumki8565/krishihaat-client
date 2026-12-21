@@ -1,5 +1,8 @@
-import { DashboardPlaceholder } from "@/components/shared/dashboard-placeholder";
+import type { Metadata } from "next";
+import { AdminOverview } from "@/components/admin/admin-overview";
+
+export const metadata: Metadata = { title: "Admin Dashboard" };
 
 export default function AdminDashboardPage(): React.JSX.Element {
-  return <DashboardPlaceholder title="Admin dashboard" role="admin" />;
+  return <AdminOverview />;
 }

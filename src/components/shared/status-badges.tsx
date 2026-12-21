@@ -118,3 +118,31 @@ export function RecordStatusBadge({
   const item = RECORD_STATUS[status];
   return <StatusBadge tone={item.tone} label={t(item.label)} />;
 }
+
+export function ActiveBadge({
+  active,
+}: {
+  active: boolean;
+}): React.JSX.Element {
+  const { t } = useLanguage();
+  return (
+    <StatusBadge
+      tone={active ? "emerald" : "slate"}
+      label={active ? t("status.active") : t("status.inactive")}
+    />
+  );
+}
+
+export function VerifiedBadge({
+  verified,
+}: {
+  verified: boolean;
+}): React.JSX.Element {
+  const { t } = useLanguage();
+  return (
+    <StatusBadge
+      tone={verified ? "emerald" : "amber"}
+      label={verified ? t("users.verified") : t("users.unverified")}
+    />
+  );
+}
