@@ -8,6 +8,7 @@ import { ResultShell } from "@/components/payment/result-shell";
 import { AuthGuard } from "@/components/shared/auth-guard";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/components/providers/language-provider";
+import { useToastOnce } from "@/hooks/use-toast-once";
 import { getBatchHref } from "@/lib/payment";
 import { apiFetchAuth } from "@/lib/token";
 
@@ -21,13 +22,15 @@ interface CancelResponse {
   result: "confirmed" | "sold_out" | "failed" | "cancelled" | "pending";
 }
 
-export function PaymentCancelView({
+function CancelContent({
   tranId,
   batchId,
 }: PaymentCancelViewProps): React.JSX.Element {
   const router = useRouter();
   const { t } = useLanguage();
+  useToastOnce("info", t("pay.cancel.title"));
 
+  // tell the server the buyer cancelled; an order that is already paid goes to the success page
   useEffect((): (() => void) => {
     let active = true;
 
@@ -55,24 +58,32 @@ export function PaymentCancelView({
   }, [tranId, router]);
 
   return (
+    <main className="mx-auto max-w-2xl px-4 py-10 sm:py-14">
+      <ResultShell
+        icon={Ban}
+        tone="neutral"
+        title={t("pay.cancel.title")}
+        text={t("pay.cancel.text")}
+      >
+        <div className="flex flex-wrap justify-center gap-3">
+          <Button asChild>
+            <Link href={getBatchHref(batchId)}>{t("pay.backToBatch")}</Link>
+          </Button>
+          <Button variant="outline" asChild>
+            <Link href="/batches">{t("pay.browse")}</Link>
+          </Button>
+        </div>
+      </ResultShell>
+    </main>
+  );
+}
+
+export function PaymentCancelView(
+  props: PaymentCancelViewProps,
+): React.JSX.Element {
+  return (
     <AuthGuard allowedRoles={["user"]}>
-      <main className="mx-auto max-w-2xl px-4 py-10 sm:py-14">
-        <ResultShell
-          icon={Ban}
-          tone="neutral"
-          title={t("pay.cancel.title")}
-          text={t("pay.cancel.text")}
-        >
-          <div className="flex flex-wrap justify-center gap-3">
-            <Button asChild>
-              <Link href={getBatchHref(batchId)}>{t("pay.backToBatch")}</Link>
-            </Button>
-            <Button variant="outline" asChild>
-              <Link href="/batches">{t("pay.browse")}</Link>
-            </Button>
-          </div>
-        </ResultShell>
-      </main>
+      <CancelContent {...props} />
     </AuthGuard>
   );
 }

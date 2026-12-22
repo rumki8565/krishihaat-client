@@ -17,6 +17,7 @@ import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/components/providers/language-provider";
 import { apiFetchAuth } from "@/lib/token";
 import type { Order } from "@/types/order";
+import { useToastOnce } from "@/hooks/use-toast-once";
 
 interface PaymentSuccessViewProps {
   tranId: string;
@@ -102,6 +103,19 @@ function SuccessContent({
       active = false;
     };
   }, [tranId, sessionId, attempt, router]);
+
+  const toastInfo: {
+    kind: "success" | "warning" | "error" | null;
+    message: string;
+  } =
+    view.kind === "confirmed"
+      ? { kind: "success", message: t("pay.success.title") }
+      : view.kind === "sold_out"
+        ? { kind: "warning", message: t("pay.soldOut.title") }
+        : view.kind === "error"
+          ? { kind: "error", message: t("pay.error.title") }
+          : { kind: null, message: "" };
+  useToastOnce(toastInfo.kind, toastInfo.message);
 
   function retry(): void {
     setView({ kind: "loading" });

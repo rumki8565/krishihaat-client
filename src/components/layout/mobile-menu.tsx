@@ -35,7 +35,7 @@ export function MobileMenu({
         <Button
           variant="ghost"
           size="icon"
-          className="md:hidden"
+          className="lg:hidden"
           aria-label={t("nav.menu")}
         >
           <Menu className="size-5" />

@@ -27,7 +27,7 @@ export function Navbar(): React.JSX.Element {
 
         <nav
           aria-label={t("nav.main")}
-          className="hidden items-center gap-1 md:flex"
+          className="hidden items-center gap-1 lg:flex"
         >
           {NAV_ITEMS.map((item) => {
             const active: boolean = isActivePath(pathname, item.href);
