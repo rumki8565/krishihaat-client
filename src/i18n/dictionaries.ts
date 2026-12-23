@@ -651,6 +651,8 @@ const en = {
     "We could not find the page you are looking for. It may have moved, or the link may be wrong.",
   "error.title": "Something went wrong",
   "error.text": "An unexpected error happened. Please try again.",
+  "footer.privacy": "Privacy Policy",
+  "footer.terms": "Terms of Service",
 };
 
 export type TranslationKey = keyof typeof en;
@@ -1296,6 +1298,8 @@ const bn: Record<TranslationKey, string> = {
     "আপনি যে পেজটি খুঁজছেন তা পাওয়া যায়নি। হয়তো এটি সরে গেছে, অথবা লিংকটি ভুল।",
   "error.title": "কিছু একটা সমস্যা হয়েছে",
   "error.text": "একটি অপ্রত্যাশিত সমস্যা হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।",
+  "footer.privacy": "গোপনীয়তা নীতি",
+  "footer.terms": "ব্যবহারের শর্তাবলী",
 };
 
 export const dictionaries: Record<Language, Record<TranslationKey, string>> = {
